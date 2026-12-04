@@ -15,6 +15,7 @@ Sair de um objetivo de negócio ("quero captar contatos para meu e-book") para u
 
 - O cliente quer só uma peça (um projeto, uma página, um e-mail): use `criar-projeto`, `criar-pagina` ou `criar-email`.
 - O cliente quer uma campanha para a base: use `criar-email`. Esta skill nunca cria campanha.
+- O cliente quer o acompanhamento em vários canais (e-mail, depois WhatsApp, depois SMS): use `criar-automacao`, que monta o fluxo e as entradas por página numa automação.
 
 ## Como falar com o cliente
 
@@ -38,7 +39,7 @@ Antes de qualquer chamada de escrita, chame `get_machines` e apresente o plano e
 > **Projeto de e-mail:** E-book Receitas Fit
 > **Ícone das páginas:** o ícone do site ou o logo da marca, na aba do navegador (só se o cliente tiver um)
 > **Página de obrigado:** obrigado-receitas-fit, dizendo que o e-book chegou por e-mail
-> **Página de captura:** ebook-receitas-fit, com título, benefícios e o formulário de nome e e-mail; quem se cadastra vai para a página de obrigado
+> **Página de captura:** ebook-receitas-fit, com título, benefícios e o formulário de nome e e-mail (e telefone, se o projeto envia por WhatsApp, SMS ou voz); quem se cadastra vai para a página de obrigado
 > **E-mails automáticos (Sequência Inicial):**
 > 1. Assim que a pessoa se cadastrar: "Seu e-book chegou", com o link de entrega
 > 2. 1 dia depois: uma receita do e-book e uma dica

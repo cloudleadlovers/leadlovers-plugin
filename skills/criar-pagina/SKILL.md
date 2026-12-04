@@ -24,7 +24,7 @@ Criar uma página dentro de um projeto, com o conteúdo aprovado pelo cliente e,
 
 ## Passo 1, projeto
 
-Toda página pertence a um projeto, e quem preenche o formulário dela entra nesse projeto. Liste os projetos pelo nome com `get_machines`, fora os de automação (veja o glossário), e pergunte em qual a página vai. Se a conta não tiver projeto, ofereça criar um com `criar-projeto`.
+Toda página pertence a um projeto, e quem preenche o formulário dela entra nesse projeto. Liste os projetos pelo nome com `get_machines`, fora os do editor de automação antigo (veja o glossário), e pergunte em qual a página vai. Numa automação (tipo 10) a página só recebe contatos depois de virar entrada da automação e ela ser publicada: siga `criar-automacao` para ligar. Se a conta não tiver projeto, ofereça criar um com `criar-projeto`.
 
 Página de captura só em projeto de e-mail (tipo 1 no glossário): o formulário padrão pede o e-mail da pessoa. Se o cliente escolher um projeto de outro canal (WhatsApp, SMS e os demais), explique isso em uma frase e ofereça um projeto de e-mail no lugar.
 
@@ -65,7 +65,7 @@ O formulário padrão, com as regras do que pode e do que não pode mudar nele, 
 
 ## Passo 4, confirmação
 
-Resuma em uma linha e espere o "sim": "Vou criar a página de obrigado obrigado-confeitaria e a página de captura curso-confeitaria no projeto Curso de Confeitaria, com o formulário de nome e e-mail, levando quem se cadastrar para a de obrigado. Posso criar?".
+Resuma em uma linha e espere o "sim": "Vou criar a página de obrigado obrigado-confeitaria e a página de captura curso-confeitaria no projeto Curso de Confeitaria, com o formulário de nome e e-mail (e telefone, se o projeto envia por WhatsApp, SMS ou voz), levando quem se cadastrar para a de obrigado. Posso criar?".
 
 ## Resultado
 
